@@ -17,9 +17,10 @@ Host a small web project on a Linux VM in Azure and demonstrate:
 
 ## 🚀 Live Demo
 
-- VM IP: `[<INSERT_PUBLIC_IP>](http://20.187.148.251/)`  
-- Nginx hosting the project: `[<INSERT_PUBLIC_IP>](http://20.187.148.251/)`  
+- VM IP: [20.187.148.251](http://20.187.148.251/)  
+- Nginx hosting the project: [20.187.148.251](http://20.187.148.251/)  
   *(You can visit this IP to see the deployed site in action)*
+
 
 ---
 
