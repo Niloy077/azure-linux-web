@@ -57,10 +57,10 @@ The full web project is available in my main repository:
 
 
 - **VM Overview**  
-<img src="VM_Azure_portal.png" alt="Azure portal VM Overview" width="600">
+<img src="VM Azure portal.png" alt="Azure portal VM Overview" width="600">
 
 - **Terminal / SSH Access**  
-<img src="terminal_ssh_access.png" alt="Terminal SSH Access" width="600">
+<img src="terminal_ssh access.png" alt="Terminal SSH Access" width="600">
 
 - **Nginx Status**  
 <img src="nginx status.png" alt="Nginx Status" width="600">
