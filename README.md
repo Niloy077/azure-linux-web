@@ -56,10 +56,10 @@ The full web project is available in my main repository:
 ## 📸 Screenshots
 
 
-- Azure portal VM Overview: `VM Azure portal.png`
-- Terminal/SSH Access: `terminal_ssh access.png`  
-- Nginx Status: `nginx status.png`  
-- Deployed Site: `deployed.png`  
+![Azure portal VM Overview](VM_Azure_portal.png)
+![Terminal/SSH Access](terminal_ssh_access.png)
+![Nginx Status](nginx_status.png)
+![Deployed Site](deployed.png)
 
 ---
 
