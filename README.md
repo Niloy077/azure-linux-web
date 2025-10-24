@@ -17,8 +17,8 @@ Host a small web project on a Linux VM in Azure and demonstrate:
 
 ## 🚀 Live Demo
 
-- VM IP: `<INSERT_PUBLIC_IP>`  
-- Nginx hosting the project: `<INSERT_PUBLIC_IP>`  
+- VM IP: `[<INSERT_PUBLIC_IP>](http://20.187.148.251/)`  
+- Nginx hosting the project: `[<INSERT_PUBLIC_IP>](http://20.187.148.251/)`  
   *(You can visit this IP to see the deployed site in action)*
 
 ---
@@ -27,7 +27,7 @@ Host a small web project on a Linux VM in Azure and demonstrate:
 
 The full web project is available in my main repository:
 
-[Review_Point Repository](https://github.com/77/Review_Point)
+[Review_Point Repository](https://github.com/Niloy077/Review_Point)
 
 > This repo only contains minimal files to demonstrate Azure deployment. Full HTML, CSS, JS, and image assets are in the main repository.
 
@@ -57,6 +57,7 @@ The full web project is available in my main repository:
 
 *(Insert screenshots showing VM terminal, Nginx status, and deployed site)*
 
+- Azure portal VM Overview: 
 - Terminal/SSH Access: `<INSERT_SCREENSHOT>`  
 - Nginx Status: `<INSERT_SCREENSHOT>`  
 - Deployed Site: `<INSERT_SCREENSHOT>`  
